@@ -11,6 +11,16 @@ export function GET() {
   const l: string[] = [];
   l.push(`# ${c.negocio.nome}`, "", `> ${c.seo?.descricao ?? c.negocio.descricao}`, "");
   l.push(`${c.negocio.nome} é ${c.negocio.segmento.replace(/^\p{Lu}(?=\p{Ll})/u, (m) => m.toLowerCase())}. ${c.negocio.descricao}`, "");
+  // Formato recomendado (llmstxt.org): seção H2 com lista de links "- [nome](url): descrição".
+  const base = c.seo?.url ?? "";
+  l.push("## Páginas", "",
+    `- [Site](${base}/): apresentação, atendimento, como funciona, valores, depoimentos e dúvidas`,
+    `- [Valores](${base}/#atendimento): sessão avulsa e pacotes`,
+    `- [Como funciona](${base}/#como-funciona): etapas do atendimento online`,
+    `- [Dúvidas](${base}/#duvidas): perguntas frequentes`,
+    `- [Links](${base}/links): agendamento pelo WhatsApp e atalhos`,
+    `- [Agendar pelo WhatsApp](${linkWhatsapp(c.contato.whatsapp, c.contato.mensagemWhatsapp)}): contato direto para marcar a sessão`,
+    "");
   if (c.sobre?.texto) l.push("## Sobre", "", c.sobre.texto, "");
   l.push("## Atendimento", "");
   for (const s of c.servicos.itens) l.push(`- **${s.nome}**: ${s.descricao}`);

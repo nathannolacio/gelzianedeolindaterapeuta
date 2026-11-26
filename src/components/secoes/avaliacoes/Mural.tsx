@@ -50,7 +50,7 @@ export function Mural({ itens }: { itens: Item[] }) {
               key={d.nome + i}
               onClick={() => !ativo && irPara(i)}
               className={`flex w-[80vw] shrink-0 snap-center transition duration-500 md:w-[36rem] ${
-                ativo ? "scale-100 opacity-100" : "scale-[0.92] cursor-pointer opacity-60 blur-[1px]"
+                ativo ? "scale-100 opacity-100" : "scale-[0.92] cursor-pointer opacity-75 blur-[1px]"
               }`}
             >
               {/* data-tom="claro": cartão claro com texto escuro, contraste alto sobre o fundo roxo */}
@@ -69,7 +69,7 @@ export function Mural({ itens }: { itens: Item[] }) {
       </ul>
 
       {itens.length > 1 && (
-        <div className="flex items-center justify-center gap-2" role="group" aria-label="Escolher depoimento">
+        <div className="flex items-center justify-center" role="group" aria-label="Escolher depoimento">
           <button
             type="button"
             onClick={() => irPara(atual - 1)}
@@ -86,8 +86,11 @@ export function Mural({ itens }: { itens: Item[] }) {
               onClick={() => irPara(i)}
               aria-label={`Depoimento ${i + 1} de ${itens.length}`}
               aria-current={i === atual}
-              className={`h-2 rounded-full transition-all ${i === atual ? "w-6 bg-acento" : "w-2 bg-acento/35"}`}
-            />
+              className="grid h-6 min-w-6 place-items-center"
+            >
+              {/* área de toque de 24px; o pontinho visível continua do mesmo tamanho */}
+              <span aria-hidden className={`block h-2 rounded-full transition-all ${i === atual ? "w-6 bg-acento" : "w-2 bg-acento/35"}`} />
+            </button>
           ))}
           <button
             type="button"
