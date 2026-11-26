@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   agentRules: false,
   experimental: {
     agentUpgrade: "security",
+    // CSS embutido no HTML: elimina o pedido que bloqueava a primeira pintura
+    inlineCss: true,
   },
   output: "export",
   images: { unoptimized: true },

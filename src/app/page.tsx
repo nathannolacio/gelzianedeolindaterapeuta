@@ -12,8 +12,8 @@ import { HeroNavbar } from "./_hero/HeroNavbar";
 import { FolhaDourada } from "./_hero/FolhaDourada";
 import "./_hero/hero.css";
 
-const HERO_SRCSET = "/cliente/hero-recortada-520.webp 520w, /cliente/hero-recortada-720.webp 720w, /cliente/hero-recortada.webp 846w";
-const HERO_SIZES = "(min-width: 1024px) 360px, 260px";
+const HERO_SRCSET = "/cliente/hero-recortada-400.webp 400w, /cliente/hero-recortada-520.webp 520w, /cliente/hero-recortada-720.webp 720w, /cliente/hero-recortada.webp 846w";
+const HERO_SIZES = "(min-width: 1024px) 360px, (min-width: 640px) 260px, 200px";
 
 /** Dados estruturados (schema.org) só com fatos confirmados: atendimento online, sem endereço físico. */
 function dadosEstruturados() {
