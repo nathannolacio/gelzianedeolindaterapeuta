@@ -1,0 +1,105 @@
+/*
+ * Identidade visual da marca: cores, fontes e formas.
+ * Todo o site lê estes valores; para mudar o visual, mude aqui.
+ */
+:root {
+  /* Cores */
+  --cor-marca:#6d3890;            /* cor principal da marca (logo, botões, faixas) */
+  --cor-marca-contraste:#fbf7ff;  /* texto sobre a cor principal */
+  --cor-fundo:#f8f4fb;            /* fundo do site */
+  --cor-superficie:#efe6f6;       /* fundo alternativo de seções e cards */
+  --cor-cartao-depoimento:#fcf9ff; /* branco-lavanda dos cartões de depoimento */
+  --cor-tinta:#2b1a38;            /* texto principal */
+  --cor-tinta-suave:#503d5e;      /* texto secundário */
+  --cor-destaque:#e8b020;         /* detalhes: estrelas, selos, sublinhados */
+  --cor-sobre-destaque:#2b1a38;   /* texto sobre a cor de destaque */
+
+  /* Fontes (instaladas em src/styles/fontes.ts) */
+  --fonte-titulo:var(--font-playfair-local, "Playfair Display Variable"), ui-serif, Georgia, serif;
+  --fonte-texto:var(--font-nunito-local, "Nunito Sans Variable"), ui-sans-serif, system-ui, sans-serif;
+
+  /* Escala compartilhada pela página e pela prancha de identidade. */
+  --espaco-1: 4px;
+  --espaco-2: 8px;
+  --espaco-3: 12px;
+  --espaco-4: 16px;
+  --espaco-5: 24px;
+  --espaco-6: 32px;
+  --espaco-7: 48px;
+  --espaco-8: 64px;
+  --espaco-9: 96px;
+  --espaco-10: 128px;
+  --texto-hero: clamp(2.5rem, 6vw, 5rem);
+  --texto-secao: clamp(2rem, 4.2vw, 3.5rem);
+  --texto-subtitulo: clamp(1.25rem, 2vw, 1.5rem);
+  --texto-destaque: clamp(1.125rem, 1.6vw, 1.3125rem);
+  --texto-corpo: 1.0625rem;
+  --texto-pequeno: 0.9375rem;
+
+  /* Personalidade dos títulos */
+  --titulo-peso:600;
+  --titulo-espacamento:-0.03em;
+  --titulo-caixa: none;            /* none | uppercase */
+  --titulo-entrelinha:1.05;
+
+  /* Formas */
+  --raio-pequeno: 6px;
+  --raio:18px;
+  --raio-grande:34px;
+  --raio-botao: 999px;             /* 999px = pílula, 0 = reto */
+  --sombra:0 18px 40px -24px rgb(109 56 144 / 0.45);
+}
+
+/*
+ * Dourado metálico: onde o dourado é preenchimento (botões, selo), vira degradê
+ * com reflexo, brilho e sombra de relevo, para parecer metal e não tinta.
+ */
+:root {
+  --ouro: linear-gradient(135deg, #b9800f 0%, #f5d56b 22%, #e8b020 42%, #fff1ae 55%, #e0a91d 72%, #b9800f 100%);
+  --ouro-selo:
+    radial-gradient(circle at 28% 22%, rgb(255 250 220 / 0.85), transparent 38%),
+    conic-gradient(from 210deg, #b9800f, #f7df8a, #e8b020, #fff3b8, #d49a18, #b9800f, #f2d36b, #b9800f);
+}
+
+[data-tom="marca"] .bg-acento,
+[data-tom="escuro"] .bg-acento {
+  background-image: var(--ouro);
+  background-size: 220% 220%;
+  background-position: 0% 0%;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.65),
+    inset 0 -2px 5px rgb(120 70 0 / 0.35),
+    0 8px 20px -8px rgb(232 176 32 / 0.65);
+  transition: background-position 0.7s ease, filter 0.2s;
+}
+[data-tom="marca"] .bg-acento:hover,
+[data-tom="escuro"] .bg-acento:hover {
+  background-position: 100% 100%;
+}
+
+/* Selo girando: o disco dourado vira um aro de metal com brilho. */
+div[role="img"] svg circle[fill="var(--cor-destaque)"] {
+  fill: transparent;
+}
+div[role="img"] > .relative.aspect-square::before {
+  content: "";
+  position: absolute;
+  inset: 1%;
+  border-radius: 50%;
+  background: var(--ouro-selo);
+  box-shadow:
+    inset 0 2px 3px rgb(255 255 255 / 0.7),
+    inset 0 -4px 8px rgb(110 65 0 / 0.4),
+    0 6px 16px -6px rgb(120 70 0 / 0.5);
+}
+
+/* Metal dourado reutilizável: mesmo degradê, reflexo e relevo do selo rotativo. */
+.ouro-metal {
+  position: relative;
+  background: var(--ouro-selo);
+  color: #4a2a00;
+  box-shadow:
+    inset 0 2px 3px rgb(255 255 255 / 0.7),
+    inset 0 -4px 8px rgb(110 65 0 / 0.4),
+    0 6px 16px -6px rgb(120 70 0 / 0.5);
+}

@@ -1,0 +1,400 @@
+{
+  "modoDemo": false,
+  "negocio": {
+    "nome": "Gelziane Deolinda",
+    "segmento": "Terapeuta TRG",
+    "cidade": "atendimento online",
+    "frase": "Terapia online para mulheres sobrecarregadas",
+    "descricao": "Um atendimento individual para falar da sobrecarga e compreender o que você está vivendo. Sessões online de uma hora, uma vez por semana.",
+    "selo": "Terapia e escuta",
+    "apresentacao": "Gelziane Deolinda · Terapeuta TRG",
+    "acaoPrincipal": "Conversar pelo WhatsApp",
+    "acaoSecundaria": {
+      "rotulo": "Entender o atendimento",
+      "href": "#como-funciona"
+    }
+  },
+  "identidade": {
+    "logo": "",
+    "recorte": "arco",
+    "estilo": "organico",
+    "icone": "Sprout",
+    "seloTexto": "Terapia TRG ✦ Escuta ✦ Mulheres ✦"
+  },
+  "contato": {
+    "whatsapp": "5582988788209",
+    "mensagemWhatsapp": "Oi, Gelziane! Vi seu site e quero saber como funciona o atendimento online.",
+    "telefone": "",
+    "email": "",
+    "endereco": "Atendimento online",
+    "bairroCidade": "sob agendamento",
+    "mapsUrl": "",
+    "horarios": []
+  },
+  "redes": {
+    "instagram": {
+      "usuario": "gelzianedeolinda",
+      "url": "https://www.instagram.com/gelzianedeolinda/"
+    },
+    "facebook": "",
+    "tiktok": ""
+  },
+  "fotos": {
+    "hero": {
+      "src": "/cliente/hero-recortada.webp",
+      "alt": "Gelziane Deolinda, terapeuta, de óculos e jaleco branco, com a mão apoiada no queixo"
+    },
+    "sobre": {
+      "src": "/cliente/sobre-retrato-azul-limpo.jpeg",
+      "alt": "Gelziane Deolinda sentada em uma poltrona, com blusa azul e calça clara"
+    },
+    "cta": {
+      "src": "/cliente/cta.jpg",
+      "alt": "Retrato de Gelziane Deolinda"
+    }
+  },
+  "sobre": {
+    "titulo": "Conheça Gelziane Deolinda",
+    "texto": "Sou terapeuta TRG e estudante de Psicanálise no Instituto Andrea Vermont. Também estudo Psicologia.\n\nNo atendimento, escuto sua história e o que você deseja compreender sobre suas emoções, relações e escolhas. O acompanhamento considera o que você traz e respeita o seu ritmo.",
+    "manifesto": "",
+    "pilares": [
+      {
+        "titulo": "Atendimento individual",
+        "icone": "UserRound",
+        "texto": ""
+      },
+      {
+        "titulo": "Brasil e exterior",
+        "icone": "Globe",
+        "texto": ""
+      },
+      {
+        "titulo": "Encontros semanais",
+        "icone": "CalendarDays",
+        "texto": ""
+      }
+    ],
+    "numeros": []
+  },
+  "servicos": {
+    "titulo": "Atendimento individual e projetos",
+    "intro": "O atendimento terapêutico acontece online, em encontros individuais. Conheça também as propostas de acolhimento para mulheres e mães.",
+    "itens": [
+      {
+        "nome": "Atendimento terapêutico individual",
+        "icone": "MessageCircleHeart",
+        "descricao": "Um acompanhamento para conversar sobre suas experiências emocionais e os padrões que se repetem na sua vida. Atendo mulheres no Brasil e brasileiras que moram no exterior.",
+        "botao": "Conversar sobre o atendimento",
+        "mensagemWhatsapp": "Oi, Gelziane! Quero saber mais sobre o atendimento terapêutico individual online."
+      }
+    ],
+    "projetos": {
+      "titulo": "Projetos de acolhimento",
+      "intro": "As propostas abaixo terão seus formatos e disponibilidade divulgados quando estiverem definidos.",
+      "itens": [
+        {
+          "nome": "Mãe Atípica",
+          "icone": "HeartHandshake",
+          "mensagemWhatsapp": "Oi, Gelziane! Quero saber mais sobre o projeto Mãe Atípica.",
+          "descricao": "Uma proposta de acolhimento para mães atípicas, com atenção aos desafios e às emoções que fazem parte dessa experiência."
+        },
+        {
+          "nome": "Respira Mãe",
+          "icone": "Wind",
+          "mensagemWhatsapp": "Oi, Gelziane! Quero saber mais sobre o projeto Respira Mãe.",
+          "descricao": "Uma proposta de pausa e autocuidado para mães reconhecerem suas necessidades em meio às responsabilidades da maternidade."
+        },
+        {
+          "nome": "Café com Leveza",
+          "icone": "Coffee",
+          "mensagemWhatsapp": "Oi, Gelziane! Quero saber mais sobre o Café com Leveza.",
+          "descricao": "Uma proposta de encontros e conversas para compartilhar experiências, ouvir outras mulheres e falar sobre cuidado emocional."
+        }
+      ]
+    }
+  },
+  "galeria": {
+    "titulo": "Fotos",
+    "fotos": []
+  },
+  "avaliacoes": {
+    "titulo": "Depoimentos",
+    "nota": 0,
+    "total": 0,
+    "fonteUrl": "",
+    "itens": [
+      {
+        "nome": "Dry",
+        "destaque": "Minha primeira experiência com a TRG foi simplesmente extraordinária.",
+        "texto": "Fui acolhida com muita atenção, simpatia e profissionalismo. Vivi uma experiência profunda, revisitando meu passado de uma maneira que nunca havia feito antes. Terminei a sessão encantada e com a sensação de que iniciei uma jornada muito especial de autoconhecimento."
+      },
+      {
+        "nome": "Solange",
+        "destaque": "Confiança",
+        "texto": "Em um dos piores momentos da minha vida, quem me deu e dá suporte emocional, com toda atenção e profissionalismo, é a minha terapeuta Gelziane. Sou grata pelo que tens feito por mim."
+      },
+      {
+        "nome": "Andréa",
+        "destaque": "Uma voz calma que tranquiliza demais.",
+        "texto": "Meu atendimento com a Gel, muito profissional, me deixou muito segura. Das sessões que fiz com ela, consegui liberar e conhecer muita coisa que não esperava. A forma dela de conduzir o tratamento é literalmente única com o paciente."
+      }
+    ]
+  },
+  "cta": {
+    "titulo": "Sua história merece ser acolhida",
+    "destaque": "Todos os dias alguma mulher desiste de si mesma.\nA minha missão é que não seja você!",
+    "texto": "Se você quer conhecer o atendimento, me chame no WhatsApp. Podemos conversar sobre o que você procura, os valores e o agendamento.",
+    "botao": "Conversar pelo WhatsApp"
+  },
+  "layout": {
+    "navbar": 4,
+    "secoes": [
+      {
+        "tipo": "hero",
+        "variacao": 4,
+        "tom": "claro"
+      },
+      {
+        "tipo": "sobre",
+        "variacao": 5,
+        "tom": "suave"
+      },
+      {
+        "tipo": "servicos",
+        "variacao": 4,
+        "tom": "claro"
+      },
+      {
+        "tipo": "abordagem",
+        "variacao": 6,
+        "tom": "suave"
+      },
+      {
+        "tipo": "processo",
+        "variacao": 1,
+        "tom": "claro"
+      },
+      {
+        "tipo": "pacotes",
+        "variacao": 4,
+        "tom": "suave"
+      },
+      {
+        "tipo": "avaliacoes",
+        "variacao": 4,
+        "tom": "marca"
+      },
+      {
+        "tipo": "faq",
+        "variacao": 2,
+        "tom": "claro"
+      },
+      {
+        "tipo": "cta",
+        "variacao": 3,
+        "tom": "suave"
+      }
+    ],
+    "rodape": {
+      "variacao": 4,
+      "tom": "suave"
+    },
+    "whatsappFlutuante": false,
+    "rotulosMenu": {
+      "sobre": "Sobre",
+      "servicos": "Serviços",
+      "abordagem": "Abordagem",
+      "processo": "Como funciona",
+      "pacotes": "Valores",
+      "avaliacoes": "Depoimentos",
+      "faq": "Dúvidas"
+    }
+  },
+  "abordagem": {
+    "titulo": "Como a TRG entra no acompanhamento",
+    "nome": "",
+    "texto": "TRG significa Terapia de Reprocessamento Generativo. É a abordagem que uso para trabalhar experiências e padrões emocionais que continuam pesando no presente.\n\nPodemos conversar sobre situações que você viveu e como elas aparecem hoje nos seus sentimentos e relacionamentos. O que será trabalhado depende da sua história e das suas necessidades.",
+    "citacao": "",
+    "pilares": [],
+    "temas": [
+      "Ansiedade e sobrecarga emocional",
+      "Dependência emocional",
+      "Relacionamentos difíceis",
+      "Medos e inseguranças",
+      "Dificuldades com a autoestima",
+      "Experiências dolorosas do passado",
+      "Conflitos internos",
+      "Padrões de comportamento que se repetem",
+      "Autoconhecimento",
+      "Desafios emocionais da maternidade"
+    ],
+    "temasTitulo": "O que você pode trazer para as sessões",
+    "observacao": "Cada acompanhamento tem seu próprio ritmo. Os resultados e o tempo de cada processo variam de pessoa para pessoa."
+  },
+  "processo": {
+    "titulo": "Da primeira conversa às sessões",
+    "intro": "O atendimento é individual e online. Cada sessão dura uma hora e os encontros acontecem uma vez por semana.",
+    "etapas": [
+      {
+        "titulo": "Contato e agendamento",
+        "texto": "Envie uma mensagem pelo WhatsApp para conhecer os valores e consultar os horários antes de agendar."
+      },
+      {
+        "titulo": "Primeira sessão",
+        "texto": "O primeiro encontro é dedicado a ouvir sua história e compreender o que você busca no acompanhamento."
+      },
+      {
+        "titulo": "Continuidade do atendimento",
+        "texto": "A partir dessa conversa, o trabalho segue conforme suas necessidades. A continuidade é avaliada ao longo dos encontros."
+      }
+    ],
+    "detalhes": [
+      {
+        "icone": "Video",
+        "rotulo": "Modalidade",
+        "valor": "Online"
+      },
+      {
+        "icone": "UserRound",
+        "rotulo": "Atendimento",
+        "valor": "Individual"
+      },
+      {
+        "icone": "Clock",
+        "rotulo": "Duração",
+        "valor": "Uma hora por sessão"
+      },
+      {
+        "icone": "CalendarDays",
+        "rotulo": "Frequência",
+        "valor": "Uma vez por semana"
+      }
+    ],
+    "botao": "Conversar pelo WhatsApp"
+  },
+  "pacotes": {
+    "titulo": "Antes de contratar o acompanhamento",
+    "intro": "Converse comigo pelo WhatsApp para tirar dúvidas sobre a contratação e consultar os horários.",
+    "itens": [
+      {
+        "nome": "Valores",
+        "descricao": "Os valores são informados no contato inicial, antes da contratação.",
+        "inclui": [],
+        "icone": "Wallet"
+      },
+      {
+        "nome": "Comprovante de pagamento",
+        "descricao": "Forneço recibo simples para comprovar o pagamento realizado.",
+        "inclui": [],
+        "icone": "Receipt"
+      },
+      {
+        "nome": "Continuidade",
+        "descricao": "A quantidade de sessões depende das necessidades de cada acompanhamento e é avaliada ao longo do processo.",
+        "inclui": [],
+        "icone": "CalendarDays"
+      }
+    ],
+    "observacao": "",
+    "botao": "Consultar valores",
+    "mensagemWhatsapp": "Oi, Gelziane! Quero saber os valores do atendimento individual online e como faço para agendar.",
+    "itensTitulo": "",
+    "planosTitulo": "Valores do acompanhamento",
+    "planosIntro": "Escolha o formato que combina com o seu momento. Os horários são combinados pelo WhatsApp antes de agendar.",
+    "planosNota": "Atendimento individual e online, para mulheres no Brasil e brasileiras no exterior. Recibo simples em todos os formatos.",
+    "planos": [
+      {
+        "nome": "1 sessão",
+        "descricao": "Para começar pelo encontro de acolhimento e conhecer o atendimento.",
+        "preco": "R$ 150",
+        "periodo": "sessão avulsa",
+        "inclui": [
+          "1 sessão de 1 hora",
+          "Atendimento individual e online",
+          "Recibo simples do pagamento"
+        ]
+      },
+      {
+        "nome": "6 sessões",
+        "descricao": "Para manter o ritmo de um encontro por semana.",
+        "preco": "R$ 810",
+        "periodo": "R$ 135 por sessão",
+        "destaque": true,
+        "selo": "Mais indicado",
+        "inclui": [
+          "6 sessões de 1 hora, uma por semana",
+          "Atendimento individual e online",
+          "Continuidade avaliada a cada encontro",
+          "Recibo simples do pagamento"
+        ]
+      },
+      {
+        "nome": "10 sessões",
+        "descricao": "Para quem quer se dedicar a um processo mais longo.",
+        "preco": "R$ 1.300",
+        "periodo": "R$ 130 por sessão",
+        "inclui": [
+          "10 sessões de 1 hora, uma por semana",
+          "Atendimento individual e online",
+          "Continuidade avaliada a cada encontro",
+          "Recibo simples do pagamento"
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "titulo": "Dúvidas sobre o atendimento",
+    "itens": [
+      {
+        "pergunta": "Como funciona a primeira sessão?",
+        "resposta": "O primeiro encontro é dedicado a ouvir sua história e compreender suas necessidades e objetivos. É o início da conversa sobre o acompanhamento."
+      },
+      {
+        "pergunta": "O atendimento é online?",
+        "resposta": "Sim. O atendimento é individual e online, para mulheres no Brasil e brasileiras que moram no exterior."
+      },
+      {
+        "pergunta": "Quanto tempo dura cada sessão?",
+        "resposta": "Cada sessão dura uma hora."
+      },
+      {
+        "pergunta": "Qual é a frequência dos encontros?",
+        "resposta": "Os encontros acontecem uma vez por semana."
+      },
+      {
+        "pergunta": "Quantas sessões vou precisar?",
+        "resposta": "A quantidade varia conforme as necessidades de cada acompanhamento. A continuidade é avaliada ao longo das sessões."
+      },
+      {
+        "pergunta": "Como saber se esse acompanhamento faz sentido para mim?",
+        "resposta": "Você pode conversar comigo sobre o que procura no primeiro contato. A possibilidade de acompanhamento depende das suas necessidades e da sua situação."
+      },
+      {
+        "pergunta": "Como consulto os valores?",
+        "resposta": "Os valores são informados pelo WhatsApp no contato inicial, antes da contratação."
+      },
+      {
+        "pergunta": "Recebo comprovante de pagamento?",
+        "resposta": "Sim. Forneço recibo simples para comprovação do pagamento."
+      },
+      {
+        "pergunta": "Os projetos estão com inscrições abertas?",
+        "resposta": "Os formatos e a disponibilidade de Mãe Atípica, Respira Mãe e Café com Leveza serão divulgados quando estiverem definidos."
+      }
+    ],
+    "intro": "Veja as informações sobre as sessões e o primeiro contato.",
+    "botao": "Conversar pelo WhatsApp"
+  },
+  "rodape": {
+    "assinatura": "Gelziane Deolinda · Terapeuta TRG",
+    "descricao": "Atendimento individual online para mulheres no Brasil e brasileiras no exterior.",
+    "instagramRotulo": "Instagram: @gelzianedeolinda",
+    "whatsappRotulo": "Conversar pelo WhatsApp"
+  },
+  "seo": {
+    "titulo": "Terapia online para mulheres | Gelziane Deolinda",
+    "descricao": "Atendimento individual online com Gelziane Deolinda, terapeuta TRG. Sessões semanais de uma hora para mulheres no Brasil e brasileiras no exterior.",
+    "url": "https://gelzianedeolindaterapeuta.vercel.app",
+    "imagem": "/cliente/compartilhar.jpg"
+  }
+}
