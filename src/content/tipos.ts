@@ -33,6 +33,8 @@ export type ClienteJson = {
   modoDemo: boolean;
   /** url: endereço final do site (ex.: https://gelzianedeolinda.com.br); sem ela, a imagem de compartilhamento não tem link absoluto. */
   seo?: { titulo: string; descricao: string; url?: string; imagem?: string };
+  /** Página /anamnese (só para quem já agendou; fora do Google). formUrl = link do Google Forms. */
+  anamnese?: { titulo: string; texto: string; formUrl?: string };
   negocio: {
     nome: string;
     segmento: string;

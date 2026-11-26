@@ -1,5 +1,10 @@
 {
   "modoDemo": false,
+  "anamnese": {
+    "titulo": "Anamnese",
+    "texto": "Antes da primeira sessão, preencha este formulário com calma. As respostas me ajudam a conhecer um pouco da sua história antes do nosso encontro.",
+    "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdZaKw3Do-WvRJzRWfVA9LIFHJK5MDS6MDNcFoeVfyyytLvjA/viewform?embedded=true"
+  },
   "negocio": {
     "nome": "Gelziane Deolinda",
     "segmento": "Terapeuta TRG",

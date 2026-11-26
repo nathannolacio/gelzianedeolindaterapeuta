@@ -1,0 +1,100 @@
+/* Página de links (bio do Instagram) e anamnese: mesmo fundo e detalhes dourados do hero. */
+.lk {
+  min-height: 100dvh;
+  overflow-x: clip;
+  color: var(--cor-tinta);
+  background:
+    radial-gradient(ellipse at 94% 4%, color-mix(in oklab, var(--cor-destaque) 24%, var(--cor-fundo)), transparent 40%),
+    radial-gradient(ellipse at 40% 30%, color-mix(in oklab, var(--cor-marca) 26%, var(--cor-superficie)), transparent 60%),
+    var(--cor-superficie);
+}
+.lk .he-title-destaque { color: var(--cor-marca); }
+.lk-main { max-width: 460px; margin: 0 auto; padding: 0 16px 40px; display: flex; flex-direction: column; }
+
+/* Topo: retrato à direita, nome à esquerda sem sobrepor a foto */
+.lk-topo { position: relative; height: 360px; }
+.lk-foto { position: absolute; top: 16px; right: -16px; width: 50%; height: calc(100% - 16px); }
+.lk-foto img { width: 100%; height: 100%; object-fit: cover; object-position: center top;
+  mask-image: linear-gradient(to bottom, #000 62%, transparent 98%), linear-gradient(to right, transparent 0%, #000 22%);
+  mask-composite: intersect; }
+.lk-cabecalho { position: absolute; z-index: 1; left: 4px; top: 84px; width: 50%; }
+.lk-nome { display: flex; flex-direction: column; font-size: clamp(38px, 11vw, 52px); font-weight: 400; line-height: .98; letter-spacing: -.04em; }
+.lk-segmento { margin-top: 14px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--cor-marca); }
+.lk-descricao { margin-top: 10px; max-width: 18ch; font-size: 15px; line-height: 1.5; color: var(--cor-tinta-suave); }
+.lk-descricao strong { color: var(--cor-marca); font-weight: 600; }
+
+/* Cartões: texto à esquerda e imagem 3D à direita saltando para fora do cartão */
+.lk-lista { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 30px; margin-top: 14px; }
+.lk-cartao { position: relative; display: flex; align-items: center; min-height: 128px; padding: 18px 140px 18px 20px;
+  border-radius: 22px; color: var(--cor-tinta);
+  background: linear-gradient(135deg, color-mix(in oklab, var(--he-white) 92%, transparent), color-mix(in oklab, var(--cor-superficie) 80%, var(--cor-marca) 8%));
+  border: 1px solid color-mix(in oklab, var(--cor-marca) 18%, transparent);
+  box-shadow: inset 0 1px 0 var(--he-white), 0 18px 34px -20px color-mix(in oklab, var(--cor-marca) 55%, transparent);
+  transition: transform var(--duration-fast, 250ms) var(--ease-smooth-out, ease-out); }
+.lk-cartao:hover { transform: translateY(-3px); }
+.lk-textos { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.lk-textos strong { font-family: var(--fonte-titulo); font-size: 24px; font-weight: 600; line-height: 1.05; letter-spacing: -.02em; color: var(--cor-marca); }
+.lk-textos small { font-size: 13px; line-height: 1.4; color: var(--cor-tinta-suave); }
+/* Pílula e "moeda" 3D em roxo; o dourado fica só no cartão em destaque */
+.lk-acao { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 7px 14px;
+  border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .02em; color: var(--he-white);
+  background: linear-gradient(180deg, color-mix(in oklab, var(--cor-marca) 80%, var(--he-white)), var(--cor-marca));
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.45), inset 0 -3px 6px color-mix(in oklab, var(--cor-tinta) 35%, transparent), 0 6px 14px -6px var(--cor-marca); }
+.lk-moeda { position: absolute; right: 18px; top: 50%; translate: 0 -62%; display: grid; place-items: center; width: 100px; height: 100px;
+  border-radius: 50%; rotate: -8deg; color: var(--he-white);
+  background: radial-gradient(circle at 32% 26%, color-mix(in oklab, var(--cor-marca) 45%, var(--he-white)), var(--cor-marca) 55%, color-mix(in oklab, var(--cor-marca) 60%, var(--cor-tinta)));
+  box-shadow: inset 0 4px 6px rgb(255 255 255 / 0.45), inset 0 -10px 16px color-mix(in oklab, var(--cor-tinta) 45%, transparent),
+    0 0 0 6px color-mix(in oklab, var(--cor-marca) 14%, transparent), 10px 18px 24px -10px color-mix(in oklab, var(--cor-tinta) 55%, transparent); }
+.lk-moeda::before { content: ""; position: absolute; inset: 8% 18% 52% 14%; border-radius: 50%; background: radial-gradient(ellipse at 40% 30%, rgb(255 255 255 / 0.6), transparent 70%); }
+.lk-moeda svg { position: relative; filter: drop-shadow(0 2px 2px color-mix(in oklab, var(--cor-tinta) 50%, transparent)); }
+
+/* Primeiro cartão: fundo roxo profundo, brilho dourado, moeda e pílula douradas, selo e pulso suave */
+.lk-destaque { min-height: 144px; color: var(--he-white); border-color: color-mix(in oklab, var(--cor-destaque) 70%, transparent);
+  background: radial-gradient(circle at 85% 20%, color-mix(in oklab, var(--cor-destaque) 35%, transparent), transparent 45%),
+    linear-gradient(135deg, var(--cor-marca), color-mix(in oklab, var(--cor-marca) 60%, var(--cor-tinta)));
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--cor-destaque) 18%, transparent), 0 22px 40px -18px color-mix(in oklab, var(--cor-marca) 80%, transparent); }
+.lk-destaque .lk-textos strong { color: var(--he-white); font-size: 27px; }
+.lk-destaque .lk-textos small { color: color-mix(in oklab, var(--he-white) 80%, transparent); }
+.lk-destaque .lk-acao { background: var(--ouro-selo); color: #4a2a00; box-shadow: inset 0 2px 3px rgb(255 255 255 / 0.7), inset 0 -3px 6px rgb(110 65 0 / 0.35), 0 6px 14px -6px rgb(120 70 0 / 0.5); }
+.lk-destaque .lk-moeda { background: var(--ouro-selo); color: #4a2a00;
+  box-shadow: inset 0 4px 6px rgb(255 255 255 / 0.75), inset 0 -10px 16px rgb(110 65 0 / 0.45), 0 0 0 6px color-mix(in oklab, var(--cor-destaque) 25%, transparent), 10px 18px 24px -10px rgb(30 10 40 / 0.6); }
+.lk-destaque .lk-moeda::before { inset: 0; background: radial-gradient(circle at 30% 22%, rgb(255 250 220 / 0.85), transparent 45%); }
+.lk-destaque .lk-moeda svg { filter: drop-shadow(0 1px 0 rgb(255 245 200 / 0.7)); }
+@media (prefers-reduced-motion: no-preference) {
+  .lk-destaque .lk-moeda { animation: lk-flutuar 3.2s ease-in-out infinite; }
+  @keyframes lk-flutuar { 50% { translate: 0 -70%; } }
+}
+
+.lk-rodape { margin-top: 30px; text-align: center; font-size: 12px; letter-spacing: .04em; color: var(--cor-tinta-suave); }
+
+/* Anamnese: apresentação do tamanho da tela; o formulário entra logo abaixo, também na altura da tela */
+.an-main { min-height: 100dvh; max-width: 720px; margin: 0 auto; padding: 20px 16px; display: flex; flex-direction: column; }
+.an-topo { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.an-marca { font-size: 22px; letter-spacing: -.02em; }
+.an-marca .he-title-destaque { color: var(--cor-marca); }
+.an-voltar { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; text-decoration: underline; text-underline-offset: 6px; text-decoration-color: color-mix(in oklab, var(--cor-marca) 45%, transparent); }
+
+.an-intro { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-bottom: 6vh; }
+.lk-moeda.an-moeda { position: relative; right: auto; top: auto; translate: none; margin-bottom: 26px; }
+.an-titulo { margin-top: 10px; font-size: clamp(46px, 11vw, 68px); font-weight: 400; line-height: 1; letter-spacing: -.045em; color: var(--cor-marca); }
+.an-texto { margin-top: 16px; max-width: 42ch; font-size: 16px; line-height: 1.7; color: var(--cor-tinta-suave); }
+.an-botao { display: inline-flex; align-items: center; gap: 14px; margin-top: 30px; padding: 8px 8px 8px 26px; min-height: 60px; border-radius: 999px; cursor: pointer;
+  font-size: 16px; font-weight: 600; color: var(--he-white);
+  background: radial-gradient(circle at 85% 20%, color-mix(in oklab, var(--cor-destaque) 30%, transparent), transparent 50%), linear-gradient(135deg, var(--cor-marca), color-mix(in oklab, var(--cor-marca) 60%, var(--cor-tinta)));
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--cor-destaque) 18%, transparent), 0 20px 36px -18px color-mix(in oklab, var(--cor-marca) 80%, transparent);
+  transition: transform var(--duration-fast, 250ms) var(--ease-smooth-out, ease-out); }
+.an-botao:hover { transform: translateY(-2px); }
+.lk-seta-ouro { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--ouro-selo); color: #4a2a00;
+  box-shadow: inset 0 2px 3px rgb(255 255 255 / 0.7), inset 0 -4px 8px rgb(110 65 0 / 0.4), 0 6px 16px -6px rgb(120 70 0 / 0.5); }
+.an-aviso { margin-top: 28px; font-size: 15px; color: var(--cor-tinta-suave); }
+
+/* Formulário sem moldura, sobre o fundo da página; a coluna acompanha a largura do Google Forms (640px) */
+.an-form { height: 100dvh; max-width: 704px; margin: 0 auto; padding-top: 14px; display: flex; flex-direction: column; }
+.an-form-topo { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 0 16px 10px; }
+.an-form-topo strong { font-size: 26px; font-weight: 400; letter-spacing: -.03em; color: var(--cor-marca); }
+.an-abrir { white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--cor-tinta-suave); text-decoration: underline; text-underline-offset: 4px; }
+/* A barra de rolagem do Google Forms fica fora da área visível: o iframe é mais largo que a moldura, que corta a sobra */
+.an-moldura { flex: 1; min-height: 0; position: relative; overflow: hidden; }
+.an-moldura iframe { position: absolute; top: 0; left: 0; height: 100%; width: 100%; border: 0; display: block; }
+/* Celulares já usam barra sobreposta e fina; o corte só é necessário com mouse */
+@media (hover: hover) and (pointer: fine) { .an-moldura iframe { width: calc(100% + 24px); } }
